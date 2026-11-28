@@ -1,0 +1,12 @@
+# 60-11 · Input Transformer
+
+Ward-Beck Systems input transformer type 60-11, 1983, drawn by GEB (Gerry E. Bell).
+
+## Used in
+
+[M460M](https://wardbecksystems.github.io/WBSps.ca/PAGES/M460M.html) · [M480A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M480A.html)
+
+## Drawings
+
+![1983 - B 60-11 - 60-11 INPUT TRANSFORMER - DRN GEB - ENG GEB - ISS 2.png](1983%20-%20B%2060-11%20-%2060-11%20INPUT%20TRANSFORMER%20-%20DRN%20GEB%20-%20ENG%20GEB%20-%20ISS%202.png)  
+[1983 - B 60-11 - 60-11 INPUT TRANSFORMER - DRN GEB - ENG GEB - ISS 2.png](1983%20-%20B%2060-11%20-%2060-11%20INPUT%20TRANSFORMER%20-%20DRN%20GEB%20-%20ENG%20GEB%20-%20ISS%202.png) · [note](1983%20-%20B%2060-11%20-%2060-11%20INPUT%20TRANSFORMER%20-%20DRN%20GEB%20-%20ENG%20GEB%20-%20ISS%202.png.md)

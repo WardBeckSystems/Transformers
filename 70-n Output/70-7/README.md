@@ -1,0 +1,12 @@
+# 70-7 · Output Transformer
+
+Ward-Beck Systems output transformer type 70-7, 1974.
+
+## Used in
+
+[M450A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M450A.html)
+
+## Drawings
+
+![1974 - 70-7 - OUTPUT TRANSFORMER TYPE 70-7 - ISS 2.png](1974%20-%2070-7%20-%20OUTPUT%20TRANSFORMER%20TYPE%2070-7%20-%20ISS%202.png)  
+[1974 - 70-7 - OUTPUT TRANSFORMER TYPE 70-7 - ISS 2.png](1974%20-%2070-7%20-%20OUTPUT%20TRANSFORMER%20TYPE%2070-7%20-%20ISS%202.png) · [note](1974%20-%2070-7%20-%20OUTPUT%20TRANSFORMER%20TYPE%2070-7%20-%20ISS%202.png.md)

@@ -1,0 +1,12 @@
+# 80-18 · Power Transformer
+
+Ward-Beck Systems power transformer type 80-18, 1972.
+
+## Used in
+
+[M625A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M625A.html)
+
+## Drawings
+
+![1972 - 80-18 - POWER TRANSFORMER TYPE 80-18 - ISS 4.png](1972%20-%2080-18%20-%20POWER%20TRANSFORMER%20TYPE%2080-18%20-%20ISS%204.png)  
+[1972 - 80-18 - POWER TRANSFORMER TYPE 80-18 - ISS 4.png](1972%20-%2080-18%20-%20POWER%20TRANSFORMER%20TYPE%2080-18%20-%20ISS%204.png) · [note](1972%20-%2080-18%20-%20POWER%20TRANSFORMER%20TYPE%2080-18%20-%20ISS%204.png.md)

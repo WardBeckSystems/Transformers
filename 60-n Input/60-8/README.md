@@ -1,0 +1,8 @@
+# 60-8 · Input Transformer
+
+Ward-Beck Systems input transformer type 60-8, 1968.
+
+## Drawings
+
+![1968 - 60-8 - 60-8 INPUT TRANSFORMER.png](1968%20-%2060-8%20-%2060-8%20INPUT%20TRANSFORMER.png)  
+[1968 - 60-8 - 60-8 INPUT TRANSFORMER.png](1968%20-%2060-8%20-%2060-8%20INPUT%20TRANSFORMER.png) · [note](1968%20-%2060-8%20-%2060-8%20INPUT%20TRANSFORMER.png.md)

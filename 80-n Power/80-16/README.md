@@ -1,0 +1,12 @@
+# 80-16 · Power Transformer
+
+Ward-Beck Systems power transformer type 80-16, 1970.
+
+## Used in
+
+[M610](https://wardbecksystems.github.io/WBSps.ca/PAGES/M610.html)
+
+## Drawings
+
+![1970 - 80-16 - POWER TRANSFORMER TYPE 80-16 - ISS 2.png](1970%20-%2080-16%20-%20POWER%20TRANSFORMER%20TYPE%2080-16%20-%20ISS%202.png)  
+[1970 - 80-16 - POWER TRANSFORMER TYPE 80-16 - ISS 2.png](1970%20-%2080-16%20-%20POWER%20TRANSFORMER%20TYPE%2080-16%20-%20ISS%202.png) · [note](1970%20-%2080-16%20-%20POWER%20TRANSFORMER%20TYPE%2080-16%20-%20ISS%202.png.md)
